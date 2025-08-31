@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0b1020;
+  --card: #0f162e;
+  --muted: #94a3b8;
+}
+
+html, body, #__next {
+  height: 100%;
+}
+
+body {
+  @apply bg-[#0b1020] text-white;
+}
+
+.btn {
+  @apply px-3 py-2 rounded-2xl shadow-smooth transition hover:opacity-90;
+}
+.btn-primary {
+  @apply bg-indigo-600;
+}
+.btn-ghost {
+  @apply bg-white/10;
+}
+.input {
+  @apply bg-white/10 rounded-xl px-4 py-3 outline-none focus:ring-2 focus:ring-indigo-500 placeholder-slate-400;
+}
+.card {
+  @apply bg-[#0f162e] rounded-3xl shadow-smooth;
+}
+.chip {
+  @apply px-2 py-1 rounded-full text-xs bg-white/10;
+}
